@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Authentication UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <h1><b>Authentication UI</b></h1>
+</header>
+
+<!-- MAIN CONTENT -->
+<main class="auth-wrapper">
+    <!-- Login Card -->
+    <div class="auth-card">
+        <h2>Welcome Back 👋</h2>
+        <p class="subtitle">Login to your account</p>
+
+        <form id="loginForm">
+
+            <!-- Email -->
+            <label for="loginEmail">Email</label>
+            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+
+            <!-- Password with toggle -->
+            <label for="loginPassword">Password</label>
+            <div class="password-wrapper">
+                <input type="password" id="loginPassword" placeholder="Enter your password" required>
+                <span id="togglePassword"></span>
+            </div>
+
+            <!-- Forgot Password -->
+            <p class="forgot">
+                <a href="forgot-password.html">Forgot Password?</a>
+            </p>
+
+           
+            <!-- Submit Button -->
+            <button type="submit">Login</button>
+
+            <!-- Social Login -->
+            <div class="social-login">
+                <button type="button" class="social google">Login with Google</button>
+                <button type="button" class="social facebook">Login with Facebook</button>
+            </div>
+
+        </form>
+
+        <!-- Switch to Sign Up -->
+        <p class="switch">
+            Don’t have an account? <a href="signup.html">Sign up</a>
+        </p>
+    </div>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 Auth UI Project | Designed by <strong>Shrushti</strong></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
